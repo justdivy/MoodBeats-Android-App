@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/how_are_you"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"/>
+
+        <TextView
+            android:id="@+id/btnFavorites"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❤️"
+            android:textSize="28sp"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/btnHistory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📋"
+            android:textSize="28sp"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/pick_mood"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="32dp"/>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="4"
+        android:useDefaultMargins="true">
+
+        <Button android:id="@+id/btnHappy"
+            android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:text="😊\nHappy"
+            android:textSize="18sp"
+            android:backgroundTint="@color/mood_happy"
+            android:layout_margin="8dp"/>
+
+        <Button android:id="@+id/btnSad"
+            android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:text="😢\nSad"
+            android:textSize="18sp"
+            android:backgroundTint="@color/mood_sad"
+            android:layout_margin="8dp"/>
+
+        <Button android:id="@+id/btnAngry"
+            android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:text="😠\nAngry"
+            android:textSize="18sp"
+            android:backgroundTint="@color/mood_angry"
+            android:layout_margin="8dp"/>
+
+        <Button android:id="@+id/btnChill"
+            android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:text="😎\nChill"
+            android:textSize="18sp"
+            android:backgroundTint="@color/mood_chill"
+            android:layout_margin="8dp"/>
+
+        <Button android:id="@+id/btnRomantic"
+            android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:text="💕\nRomantic"
+            android:textSize="18sp"
+            android:backgroundTint="@color/mood_romantic"
+            android:layout_margin="8dp"/>
+
+        <Button android:id="@+id/btnEnergetic"
+            android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:text="⚡\nEnergetic"
+            android:textSize="18sp"
+            android:backgroundTint="@color/mood_energetic"
+            android:layout_margin="8dp"/>
+
+        <Button android:id="@+id/btnAnxious"
+            android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:text="😰\nAnxious"
+            android:textSize="18sp"
+            android:backgroundTint="@color/mood_anxious"
+            android:layout_margin="8dp"/>
+
+        <Button android:id="@+id/btnSleepy"
+            android:layout_width="0dp" android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:text="😴\nSleepy"
+            android:textSize="18sp"
+            android:backgroundTint="@color/mood_sleepy"
+            android:layout_margin="8dp"/>
+
+    </GridLayout>
+
+</LinearLayout>
